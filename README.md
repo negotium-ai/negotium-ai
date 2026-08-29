@@ -1,23 +1,8 @@
 # Negotium AI UG (haftungsbeschränkt)
 
-Software company based in Grafschaft, Germany. We build software and AI-assisted
-digital products, and we run the tooling for the companies of our group.
-
----
-
-## Was wir tun
-
-Gegenstand der Gesellschaft ist die **Entwicklung, der Betrieb und die Vermarktung
-von Software und KI-gestützten digitalen Produkten und Inhalten** sowie die
-Erbringung damit verbundener Dienstleistungen.
-
-In der Praxis heißt das zweierlei:
-
-- **Interne Werkzeuge für die Unternehmensgruppe.** Anbindungen an die Schnittstellen
-  der Systeme, mit denen die Gruppe arbeitet: Buchhaltung, Hosting, Telefonie,
-  Analytics, Tag-Verwaltung und Werbeplattformen. Diese Werkzeuge laufen ausschließlich
-  auf eigenen Konten der Gruppe.
-- **Einzelne Werkzeuge veröffentlichen wir**, wenn sie auch außerhalb nützlich sind.
+Gegenstand der Gesellschaft ist die Entwicklung, der Betrieb und die Vermarktung von
+Software und KI-gestützten digitalen Produkten und Inhalten sowie die Erbringung damit
+verbundener Dienstleistungen.
 
 ## Öffentliche Projekte
 
@@ -35,6 +20,7 @@ In der Praxis heißt das zweierlei:
 | Registergericht | Amtsgericht Koblenz |
 | Registernummer | HRB 31935 |
 | Geschäftsführer | Florian Steinseifer |
+| Kontakt | website@negotium-ai.de |
 
 ---
 
